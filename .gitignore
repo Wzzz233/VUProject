@@ -1,0 +1,33 @@
+# Vivado build/run artifacts
+*.runs/
+*.cache/
+*.gen/
+*.hw/
+*.sim/
+*.ip_user_files/
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+*.wcfg
+*.bit
+*.dcp
+*.ltx
+*.bin
+*.mcs
+*.prm
+*.rpt
+*.vdi
+*.pb
+
+# Large / regenerated workspace areas
+/archive/
+/work/
+/logs/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.dmp

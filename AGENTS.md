@@ -13,7 +13,7 @@ Part: `xcvu065-ffvc1517-2-i` — **Virtex UltraScale, not UltraScale+**. Vivado 
 | Path | Role | Editable? |
 |---|---|---|
 | `projects/` | 10 vendor/example Vivado projects, kept exactly as delivered | **No** — copy into `work/` to build |
-| `work/` | Gitignored scratch: project copies, probes, generator scripts, generated IP | Yes |
+| `work/` | Gitignored scratch: project copies, probes, generated IP. Exception: `work/npo_carrier/*.py` generator scripts are tracked | Yes |
 | `docs/` | Source of truth: measured facts, versioned design docs, `board_monitor` reference design | Yes |
 | `docs/FMC_NPO_Demo_v0.6/` | Structured design data (CSVs, BOM, power budget, source manifest, validation) | Mostly generated — see below |
 | `output/pdf/` | The single shipped six-page design drawing | Generated |

@@ -23,8 +23,13 @@
 
 # Large / regenerated workspace areas
 /archive/
-/work/
+/work/*
+!/work/npo_carrier/
+/work/npo_carrier/*
+!/work/npo_carrier/*.py
 /logs/
+/tmp/
+/.crush/
 
 # OS/editor noise
 .DS_Store

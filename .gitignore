@@ -24,6 +24,11 @@ prj/
 *.xpr
 xsim.dir/
 transcript
+*.qdb
+*.qpg
+*.qtl
+_vmake
+_info
 *.rlx
 *.wtx
 webtalk*

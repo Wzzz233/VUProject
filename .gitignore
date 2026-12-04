@@ -36,3 +36,8 @@
 Thumbs.db
 *.swp
 *.dmp
+
+# 本地资料，不入库（公开协作仓库只放代码与工程，详见 git 历史说明）
+/docs/
+/output/
+/outputs/

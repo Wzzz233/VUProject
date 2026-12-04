@@ -1,0 +1,421 @@
+2026.1:
+ * Version 2.6 (Rev. 24)
+ * Cleaned up example design CDC warning messages and added CDC waivers for clearer Vivado report output.
+ * Added new devices support.
+ * Subcore xilinx.com:ip:axi_crossbar:2.1: Revision changes
+ * Subcore xilinx.com:ip:axi_register_slice:2.1: IP packaging metadata was updated for newer tooling compatibility, with no customer-visible functional or interface changes.
+ * Subcore xilinx.com:ip:blk_mem_gen:8.4: Improved UltraRAM inference control and refreshed IP packaging metadata format, with no functional behavior change to generated Block Memory Generator logic.
+ * Subcore xilinx.com:ip:clk_wiz:6.0: Revision changes
+ * Subcore xilinx.com:ip:clk_wizard:1.0: Revision changes
+ * Subcore xilinx.com:ip:clkx5_wiz:1.0: Revision changes
+ * Subcore xilinx.com:ip:ecc:2.0: Revision changes
+ * Subcore xilinx.com:ip:fifo_generator:13.2: Clarified reset guidance, fixed XDC waiver warnings, added dark-mode GUI assets, and updated IP packaging metadata.
+ * Subcore xilinx.com:ip:gtwizard_ultrascale:1.7: Revision changes
+ * Subcore xilinx.com:ip:ieee802d3_rs_fec:2.0: Revision changes
+ * Subcore xilinx.com:ip:ltlib:1.0: Revision changes
+ * Subcore xilinx.com:ip:vio:3.0: IP packaging metadata was updated for device filtering and newer packaging flow compatibility, with no functional or interface behavior changes.
+ * Subcore xilinx.com:ip:xsdbs:1.0: Internal naming cleanup and IP packaging metadata updates improve consistency and tool-flow compatibility without changing functional behavior.
+
+2025.2.1:
+ * Version 2.6 (Rev. 23)
+ * Revision change in one or more subcores
+
+2025.2:
+ * Version 2.6 (Rev. 22)
+ * General: Added auto device support filter.
+ * Revision change in one or more subcores
+
+2025.1.1:
+ * Version 2.6 (Rev. 21)
+ * Revision change in one or more subcores
+
+2025.1:
+ * Version 2.6 (Rev. 20)
+ * General: Updated IP Catalog taxonomy structure. This change has no impact to the IP.
+ * General: Updated packaged all example subcores with properties.
+ * Revision change in one or more subcores
+
+2024.2.2:
+ * Version 2.6 (Rev. 19)
+ * Revision change in one or more subcores
+
+2024.2.1:
+ * Version 2.6 (Rev. 18)
+ * Revision change in one or more subcores
+
+2024.2:
+ * Version 2.6 (Rev. 17)
+ * Revision change in one or more subcores
+
+2024.1.2:
+ * Version 2.6 (Rev. 16)
+ * No changes
+
+2024.1.1:
+ * Version 2.6 (Rev. 16)
+ * Revision change in one or more subcores
+
+2024.1:
+ * Version 2.6 (Rev. 15)
+ * General: IP packaging adjustments to address warnings from IP Packager integrity check
+ * General: Updated XDC constraints to fix Timing DRCs
+ * Revision change in one or more subcores
+
+2023.2.2:
+ * Version 2.6 (Rev. 14)
+ * General: New device supoort added
+
+2023.2.1:
+ * Version 2.6 (Rev. 13)
+ * Revision change in one or more subcores
+
+2023.2:
+ * Version 2.6 (Rev. 12)
+ * General: Rebrand to AMD copyright information
+ * Revision change in one or more subcores
+
+2023.1.2:
+ * Version 2.6 (Rev. 11)
+ * No changes
+
+2023.1.1:
+ * Version 2.6 (Rev. 11)
+ * No changes
+
+2023.1:
+ * Version 2.6 (Rev. 11)
+ * Revision change in one or more subcores
+
+2022.2.2:
+ * Version 2.6 (Rev. 10)
+ * Revision change in one or more subcores
+
+2022.2.1:
+ * Version 2.6 (Rev. 9)
+ * Revision change in one or more subcores
+
+2022.2:
+ * Version 2.6 (Rev. 8)
+ * Revision change in one or more subcores
+
+2022.1.2:
+ * Version 2.6 (Rev. 7)
+ * No changes
+
+2022.1.1:
+ * Version 2.6 (Rev. 7)
+ * No changes
+
+2022.1:
+ * Version 2.6 (Rev. 7)
+ * General: New device support added
+ * Revision change in one or more subcores
+
+2021.2.2:
+ * Version 2.6 (Rev. 6)
+ * No changes
+
+2021.2.1:
+ * Version 2.6 (Rev. 6)
+ * No changes
+
+2021.2:
+ * Version 2.6 (Rev. 6)
+ * General: Updated the TX_PTP_1STEP_ENABLE parameter default value
+ * Revision change in one or more subcores
+
+2021.1.1:
+ * Version 2.6 (Rev. 5)
+ * Revision change in one or more subcores
+
+2021.1:
+ * Version 2.6 (Rev. 4)
+ * Bug Fix: Added watch dog timer reset logic for RX datapath only instead of RX and TX
+ * Revision change in one or more subcores
+
+2020.3:
+ * Version 2.6 (Rev. 3)
+ * Bug Fix: Fixed the ANLT status registers read to get the actual value with two reads
+ * Revision change in one or more subcores
+
+2020.2.2:
+ * Version 2.6 (Rev. 2)
+ * No changes
+
+2020.2.1:
+ * Version 2.6 (Rev. 2)
+ * No changes
+
+2020.2:
+ * Version 2.6 (Rev. 2)
+ * General: Added ctl_an_reset signal with AXI4 register write to provide the soft reset to ANLT module
+ * Revision change in one or more subcores
+
+2020.1.1:
+ * Version 2.6 (Rev. 1)
+ * General: Added new US devices support
+ * Revision change in one or more subcores
+
+2020.1:
+ * Version 2.6
+ * Bug Fix: Removed timing constraints from the OOC XDC
+ * Bug Fix: Updated the watchdog timer logic
+ * Bug Fix: Fixed the parallel AXI4-Lite read-write issue
+ * Other: GT ports interface VLNV updated. Now it is same for board and part based design.
+ * Other: Updated with waivers in the XDC
+ * Revision change in one or more subcores
+
+2019.2.2:
+ * Version 2.5 (Rev. 2)
+ * No changes
+
+2019.2.1:
+ * Version 2.5 (Rev. 2)
+ * No changes
+
+2019.2:
+ * Version 2.5 (Rev. 2)
+ * Bug Fix: Fixed the stat_rx_aligned and other stat_rx signals visibility for AXIS user interface configuration
+ * Bug Fix: Updated the missing ANLT ctl ports with AXI4 lite config to the core
+ * Revision change in one or more subcores
+
+2019.1.3:
+ * Version 2.5 (Rev. 1)
+ * No changes
+
+2019.1.2:
+ * Version 2.5 (Rev. 1)
+ * No changes
+
+2019.1.1:
+ * Version 2.5 (Rev. 1)
+ * Bug Fix: Fixed the stat_rx_aligned and other stat_rx signals visibility for AXIS user interface configuration
+
+2019.1:
+ * Version 2.5
+ * Port Change: Added additional anlt ability ctl/stat ports
+ * Bug Fix: Exposed ctl_tx_send_idle, ctl_tx_send_lfi, ctl_tx_send_rfi ports even with AXI4-lite enabled
+ * Bug Fix: Updated regular expression for devices check
+ * Bug Fix: Updated TX_DIFFCTRL values in the trans debug module
+ * Feature Enhancement: Added board tab support for VCU108 board
+ * Feature Enhancement: Added AXI Streaming User Interface support
+ * Feature Enhancement: Added AXI4 lite statistics register enablement/disablement in the GUI
+ * Revision change in one or more subcores
+
+2018.3.1:
+ * Version 2.4
+ * No changes
+
+2018.3:
+ * Version 2.4
+ * Bug Fix: Updated the SDMDATA in the GT common wrapper when the shared logic/GT in example design
+ * Feature Enhancement: Added GT in example design option for ANLT enabled configuration
+ * Other: Added watchdog timer to reset the GT
+ * Other: Updated the constraints declarations in the XDC to remove the XDCB-5 DRCs
+ * Revision change in one or more subcores
+
+2018.2:
+ * Version 2.3 (Rev. 3)
+ * Port Change: Added user_reg0 port when AXI4-lite is enabled
+ * Port Change: Enabled the gt_rxusrclk2 port for default option
+ * Other: Added USER_REG0 register with address 0x00CC for user access
+ * Other: Registered the tx_reset_done and rx_reset_done as these are the ouputs from the IP in case of Shared Logic in Example Design
+ * Other: Added XDC constraints for the tools not to optimize the AXI register map counters
+ * Revision change in one or more subcores
+
+2018.1:
+ * Version 2.3 (Rev. 2)
+ * Port Change: Added gt_txpippmen and gt_txpippmsel input ports to the GT if Enable Additional GT Control/Status and DRP Ports is selected
+ * Feature Enhancement: Added .h header file for AXI4 lite register information
+ * Other: Moved the address space for ANLT STAT registers from 0x0758-0x0778 to 0x0258-0x0278. STAT_AN_STATUS, STAT_AN_ABILITY and STAT_AN_LINK_CTL registers are re-named to STAT_AN_STATUS_REG, STAT_AN_ABILITY_REG and STAT_AN_LINK_CTL_REG.
+ * Other: Re-named few AXI4 registers in the register map. Please refer .h header file or PG165.
+ * Revision change in one or more subcores
+
+2017.4:
+ * Version 2.3 (Rev. 1)
+ * General: Updated for timing fix
+ * Revision change in one or more subcores
+
+2017.3:
+ * Version 2.3
+ * Port Change: Updated the s_axi_pm_tick port to pm_tick
+ * Port Change: Added rx_serdes_clk output port for the rs_fec enabled with shared logic in core config
+ * Feature Enhancement: Added AXI4-Lite support for AN/LT configuration
+ * Other: Support for streaming continuous packets instead of just a burst in example design
+ * Revision change in one or more subcores
+
+2017.2:
+ * Version 2.2
+ * Port Change: Added gt_powergood signal access to user
+ * Port Change: Added ctl_an_fec_25g_rs_request signal when ANLT enabled
+ * Feature Enhancement: Added RSFEC support for runtime switchable mode
+ * Revision change in one or more subcores
+
+2017.1:
+ * Version 2.1
+ * Port Change: Added axi_switch_caui_mode output port for runtime switchable with axi4 lite enabled
+ * Port Change: Added gt_ref_clk_out output port for GT subcore in core
+ * Port Change: Added ANLT ports when ANLT is enabled
+ * Feature Enhancement: Added support for GT refclk 156.25MHz and 312.5MHz for CAUI4 line rate
+ * Feature Enhancement: Added support for optional AN/LT reduced size
+ * Other: Clocking mode is selected as Asynchronous and greyed out
+ * Revision change in one or more subcores
+
+2016.4:
+ * Version 2.0 (Rev. 1)
+ * Port Change: Changed the axi_gt_loopback signal to ctl_gt_loopback
+ * Other: Removed the clock root constraints from the core XDC when GT RX Buffer Bypass is used as the rules are updated in the SW
+ * Revision change in one or more subcores
+
+2016.3:
+ * Version 2.0
+ * Port Change: gtwiz_reset_tx_datapath and gtwiz_reset_rx_datapath ports are available by default
+ * Port Change: Added gt_txinhibit input port to the GT if Enable Additional GT Control/Status and DRP Ports is selected
+ * Port Change: Added IO ports for GT out of core feature support
+ * Feature Enhancement: GT out of core feature support
+ * Feature Enhancement: Added IPI Designer Assistance support
+ * Other: Standard DRP interface vlnv used for DRP ports for IPI design
+ * Revision change in one or more subcores
+
+2016.2:
+ * Version 1.10
+ * Updated the trans debug module with read modify write feature for DRP registers for runtime switch
+ * Added support for xqku095 -1M devices
+ * Revision change in one or more subcores
+
+2016.1:
+ * Version 1.9
+ * Changed top level signal names which contains *_vl_* with *_pcsl_*
+ * Both QPLL0 and QPLL1 clock support for GT DRP
+ * 322.161MHz clock support for runtime switchable case
+ * Added shared logic selection for CAUI4
+ * Support for the clocking and reset logic wrappers outside the core when shared logic is in example design
+ * Changes to HDL library management to support Vivado IP simulation library
+ * Revision change in one or more subcores
+
+2015.4.2:
+ * Version 1.8
+ * No changes
+
+2015.4.1:
+ * Version 1.8
+ * No changes
+
+2015.4:
+ * Version 1.8
+ * Kintex095 ffva1156 package support
+ * Support for Runtime Switchable case for CAUI-10 to 4 option as default option
+ * Virtex ultrascale -1H and -1HV devices support
+ * Ultrascale plus device support for simulation only
+ * Revision change in one or more subcores
+
+2015.3:
+ * Version 1.7
+ * RS-FEC integration in between CMAC and GT
+ * 1588 Transparent Clock 1-step, 2-step and Both
+ * Updated the port names for the reset ports
+ * Kintex095 device support added
+ * Support for RX buffer bypass for CAUI10 GTY and runtime switchable case
+ * Reduced the pipeline stages to 2-stage in between CMAC and GTH for xcvu440 device
+ * IP revision number added to HDL module, library, and include file names, to support designs with both locked and upgraded IP instances
+ * Revision change in one or more subcores
+
+2015.2.1:
+ * Version 1.6
+ * No changes
+
+2015.2:
+ * Version 1.6
+ * Example Design Code Optimization
+ * AXI4 Lite User Interface for Simplex TX/RX
+
+2015.1:
+ * Version 1.5
+ * Simplex TX/RX
+ * 1588 1 step Ordinary Clk
+ * AXI4 Lite User Interface for Duplex
+ * GT RX Buffer Bypass feature with Single-Lane for CAUI-4 Mode
+
+2014.4.1:
+ * Version 1.4 (Rev. 1)
+ * Support for latest ultra-scale devices
+
+2014.4:
+ * Version 1.4
+ * Support for xcvu160 and xcvu190 devices
+ * Added Core DRP reset port
+ * GT RX Buffer Bypass feature with Multi-Lane
+
+2014.3:
+ * Version 1.3
+ * GT Group selection in GUI tab-3
+ * Auto filling of best possible GT locations for the selected CMAC core and GT Group in GUI tab-3
+ * Licenseing the CMAC core
+ * FCS Support
+ * 1588 2-Step Ordinary Clock Support
+
+2014.2:
+ * Version 1.2
+ * CMAC core selection in GUI tab-3
+ * Auto filling of best possible GT locations for the selected CMAC core in GUI tab-3
+ * GTH Implementation Support for CAUI-10
+ * GTY Implementation Support for CAUI-10, CAUI-4, and Switchable Mode CAUI-10/CAUI-4
+
+2014.1:
+ * Version 1.1
+ * GTH Implementation on XCVU095-FFVD1924 device only without bitstream support. This is due to the timing information not being accurate; designs may fail timing
+ * GTY simulation only support for CAUI-10, CAUI-4, and Switchable Mode CAUI-10/CAUI-4
+ * Synchronous / Asynchronous Clocking Mode
+ * Shared Logic in core / example design
+ * XSIM / Questa (10.2a) / VCS (H-2013.06-sp1) / IES (12-20.016)
+
+2013.4:
+ * Version 1.0
+ * Initial release
+ * CAUI10 mode supported
+ * Note - This core is released for simulation only. Hardware implementation is not supported with this release
+
+(c) Copyright 2013 - 2026 Advanced Micro Devices, Inc. All rights reserved.
+
+This file contains confidential and proprietary information
+of AMD and is protected under U.S. and international copyright
+and other intellectual property laws.
+
+DISCLAIMER
+This disclaimer is not a license and does not grant any
+rights to the materials distributed herewith. Except as
+otherwise provided in a valid license issued to you by
+AMD, and to the maximum extent permitted by applicable
+law: (1) THESE MATERIALS ARE MADE AVAILABLE "AS IS" AND
+WITH ALL FAULTS, AND AMD HEREBY DISCLAIMS ALL WARRANTIES
+AND CONDITIONS, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING
+BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, NON-
+INFRINGEMENT, OR FITNESS FOR ANY PARTICULAR PURPOSE; and
+(2) AMD shall not be liable (whether in contract or tort,
+including negligence, or under any other theory of
+liability) for any loss or damage of any kind or nature
+related to, arising under or in connection with these
+materials, including for any direct, or any indirect,
+special, incidental, or consequential loss or damage
+(including loss of data, profits, goodwill, or any type of
+loss or damage suffered as a result of any action brought
+by a third party) even if such damage or loss was
+reasonably foreseeable or AMD had been advised of the
+possibility of the same.
+
+CRITICAL APPLICATIONS
+AMD products are not designed or intended to be fail-
+safe, or for use in any application requiring fail-safe
+performance, such as life-support or safety devices or
+systems, Class III medical devices, nuclear facilities,
+applications related to the deployment of airbags, or any
+other applications that could lead to death, personal
+injury, or severe property or environmental damage
+(individually and collectively, "Critical
+Applications"). Customer assumes the sole risk and
+liability of any use of AMD products in Critical
+Applications, subject only to applicable laws and
+regulations governing limitations on product liability.
+
+THIS COPYRIGHT NOTICE AND DISCLAIMER MUST BE RETAINED AS
+PART OF THIS FILE AT ALL TIMES.

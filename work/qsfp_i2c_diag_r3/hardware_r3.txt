@@ -1,0 +1,8 @@
+FLAGS=0x11; IDLE=0xFF
+A: present=1; 10.5 ms: SCL=1, SDA=1; 2.5 s: SCL=1, SDA=1
+  EEPROM: identifier=0x11; vendor='SE'; part='QSFP28-100G-DR1'
+  First 12 bytes: 11 07 00 F0 00 F1 01 00 00 00 00 00
+  Upper first 12 bytes: 11 0E 07 80 00 00 00 00 00 00 00 08
+  CC_BASE=PASS; CC_EXT=PASS
+B: present=0; 10.5 ms: SCL=1, SDA=1; 2.5 s: SCL=1, SDA=1
+  No module detected; EEPROM result not used.

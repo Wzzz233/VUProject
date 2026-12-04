@@ -25,6 +25,14 @@ Part: `xcvu065-ffvc1517-2-i` — **Virtex UltraScale, not UltraScale+**. Vivado 
 measured corrections recorded in `docs/板卡实测记录.md` exist precisely because some of those
 XDC files are wrong for this board.
 
+**Published scope (public repo `Wzzz233/VUProject`).** Only first-party sources are tracked:
+`docs/board_monitor/` (reference design: RTL/XDC/Tcl/Python), `work/qsfp_100g_link/`,
+`work/qsfp_i2c_diag_r2|r3|r4/`, `work/qsfp_i2c_probe|i2c_slow|wave/`, `work/sim_i2c/`, and
+`work/npo_carrier/*.py`. Everything else under `docs/` (board manuals, vendor PDFs, design
+dossiers) and `work/` (Vivado projects, generated IP, measurement dumps) is gitignored and
+exists only on the owner's machine — a fresh clone has no `docs/FMC_NPO_*`. Vivado `prj/`
+project directories are ignored too; rebuild them with the `build.tcl` in each design.
+
 ## Commands
 
 Vivado is not on PATH; call the absolute path.

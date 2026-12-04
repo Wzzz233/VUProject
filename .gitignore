@@ -20,6 +20,13 @@
 *.rpt
 *.vdi
 *.pb
+prj/
+*.xpr
+xsim.dir/
+transcript
+*.rlx
+*.wtx
+webtalk*
 
 # Large / regenerated workspace areas
 /archive/
@@ -27,6 +34,15 @@
 !/work/npo_carrier/
 /work/npo_carrier/*
 !/work/npo_carrier/*.py
+# 第一方自研工程：源码/约束/脚本入库，prj 与产物仍按上面的规则排除
+!/work/qsfp_100g_link/
+!/work/qsfp_i2c_diag_r2/
+!/work/qsfp_i2c_diag_r3/
+!/work/qsfp_i2c_diag_r4/
+!/work/qsfp_i2c_probe/
+!/work/qsfp_i2c_slow/
+!/work/qsfp_wave/
+!/work/sim_i2c/
 /logs/
 /tmp/
 /.crush/
@@ -37,7 +53,9 @@ Thumbs.db
 *.swp
 *.dmp
 
-# 本地资料，不入库（公开协作仓库只放代码与工程，详见 git 历史说明）
-/docs/
+# 本地资料，不入库；仅 board_monitor 参考设计（RTL/XDC/脚本）入库
+/docs/*
+!/docs/board_monitor/
 /output/
 /outputs/
+__pycache__/

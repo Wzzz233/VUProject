@@ -1,0 +1,4 @@
+FLAGS=0x13; IDLE=0xFF
+A: present=1; 10.5 ms: SCL=1, SDA=1; 2.5 s: SCL=1, SDA=1
+  NACK: clock observed high during ACK, but the module did not acknowledge.
+Nonzero bytes written: lower=0, upper=0

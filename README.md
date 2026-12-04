@@ -2,6 +2,8 @@
 
 主要工作区：`E:\VUProject`
 
+> 配套仿真分析工作区：`E:\celestial`（CPO→NPO 光互连时延、SI 裕量、FEC 尾延迟评估，独立 git 仓库，Python 3）。
+
 ## 当前入口 · FMC NPO 第一阶段
 
 [第一阶段收尾](docs/FMC_NPO_第一阶段收尾.md)汇总 R4 原理图、外置四轨 PCB D0、三维装配预览及验证记录。PCB D0 已可做摆位和叠层评审，正式封装和布线进入下一阶段。
